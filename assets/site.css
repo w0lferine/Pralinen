@@ -11,8 +11,6 @@
   --pill: #f0dadc;
   --sage: #e6eadc;
   --sage-ink: #344a37;
-  --amber: #f4e3cc;
-  --amber-ink: #604124;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   font: 16px/1.6 system-ui, sans-serif;
   background: var(--paper);
@@ -33,8 +31,6 @@
   --pill: #512e3d;
   --sage: #2c4134;
   --sage-ink: #cce7d0;
-  --amber: #462e24;
-  --amber-ink: #f2d5a9;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -265,15 +261,6 @@ h4 { font-size: .8rem; font-weight: 750; line-height: 1.4; }
 .product-facts h4:not(:first-child) { margin-top: .45rem; }
 .product-facts .allergen-list { margin-top: 0; }
 .ingredients { padding-left: 1.04rem; color: var(--soft); font-size: .88rem; }
-.product-note { color: var(--soft); font-size: .86rem; }
-.unconfirmed {
-  background: var(--amber);
-  color: var(--amber-ink);
-  margin-top: .75rem;
-  padding: .45rem .6rem;
-  font-size: .82rem;
-}
-.unconfirmed p { margin-top: .2rem; }
 .match { margin-top: .58rem; color: var(--accent); font-size: .83rem; font-weight: 750; }
 
 .storage {
@@ -333,7 +320,7 @@ h4 { font-size: .8rem; font-weight: 750; line-height: 1.4; }
   :root[data-theme], :root {
     color-scheme: light;
     --paper: white; --surface: white; --ink: black; --soft: #333; --accent: #542037; --line: #bbb;
-    --pill: #eee; --sage: #eee; --sage-ink: black; --amber: #eee; --amber-ink: black;
+    --pill: #eee; --sage: #eee; --sage-ink: black;
   }
   .frame { width: 100%; }
   .site-header nav, .sampler, .primary-link, .text-link, #allergen-filter, .site-footer a, .footer-tools, .match, .product-illustration { display: none !important; }

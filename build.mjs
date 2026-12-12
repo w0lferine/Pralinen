@@ -24,14 +24,10 @@ function allergenList(items, kind) {
 }
 
 function productCard(chocolate) {
-  const { id, name, form, description, ingredients, allergens, possibleTraces, otherIngredients, unconfirmed } = chocolate;
+  const { id, name, form, description, ingredients, allergens, possibleTraces, otherIngredients } = chocolate;
   const groups = new Set(
-    [...allergens, ...possibleTraces, ...otherIngredients, ...unconfirmed].flatMap(({ groups }) => groups)
+    [...allergens, ...possibleTraces, ...otherIngredients].flatMap(({ groups }) => groups)
   );
-  const traceList = possibleTraces.length
-    ? allergenList(possibleTraces, 'trace')
-    : '<p class="product-note">Für diese Sorte sind einzelne Spurenangaben noch offen.</p>';
-
   return `        <article class="product" id="${escape(id)}" aria-labelledby="${escape(id)}-name" data-allergens="${escape([...groups].join(' '))}">
           <div class="product-illustration ${escape(chocolate.illustration.tone)}">
             ${illustration(chocolate)}
@@ -50,12 +46,10 @@ function productCard(chocolate) {
               <div class="product-facts">
                 <h4>Zutaten</h4>
                 <ul class="ingredients">${ingredients.map((ingredient) => '<li>' + escape(ingredient) + '</li>').join('')}</ul>
-                <h4>Mögliche Spuren</h4>
-                ${traceList}
+                ${possibleTraces.length ? '<h4>Mögliche Spuren</h4>' + allergenList(possibleTraces, 'trace') : ''}
                 ${otherIngredients.length ? '<h4>Weitere relevante Zutaten</h4>' + allergenList(otherIngredients, 'other') : ''}
               </div>
             </details>
-            ${unconfirmed.length ? '<div class="unconfirmed"><h4>Angaben unvollständig</h4>' + unconfirmed.map(({text}) => '<p>' + escape(text) + '</p>').join('') + '</div>' : ''}
             <p class="match" hidden>Angaben zu deiner Auswahl vorhanden</p>
           </div>
         </article>`;
@@ -126,7 +120,7 @@ const html = `<!doctype html>
             ${collection.allergyNotice.map((paragraph) => '<p>' + escape(paragraph) + '</p>').join('\n')}
             <fieldset id="allergen-filter" hidden>
               <legend>Allergen-Check</legend>
-              <p id="allergen-explanation">Wähle die Zutaten, auf die du achten möchtest. Der Check markiert Sorten, bei denen sie als Zutat, mögliche Spur oder offene Angabe aufgeführt sind. Der Hinweis zu möglichen Spuren aus unserer Küche gilt für alle Sorten.</p>
+              <p id="allergen-explanation">Wähle die Zutaten, auf die du achten möchtest. Der Check markiert Sorten, bei denen sie als Zutat oder mögliche Spur aufgeführt sind. Der Hinweis zu möglichen Spuren aus unserer Küche gilt für alle Sorten.</p>
               <div class="filter-options" aria-describedby="allergen-explanation">
                 ${choices}
               </div>
