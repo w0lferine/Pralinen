@@ -1,0 +1,462 @@
+{
+  "year": 2026,
+  "tagline": "Sechs kleine Genussmomente – mit Liebe handgemacht.",
+  "intro": [
+    "Auch in diesem Jahr haben wir wieder fleißig gerührt, geschmolzen, gefüllt und genascht. Herausgekommen sind sechs handgemachte Weihnachtspralinen: fruchtig, nussig, knusprig, cremig und natürlich mit jeder Menge Schokolade.",
+    "Wir wünschen euch viel Freude beim Probieren und eine wunderschöne Weihnachtszeit!",
+    "Eure Diana & euer Moritz ❤️"
+  ],
+  "allergyNotice": [
+    "Unsere Weihnachtspralinen werden liebevoll von Hand in unserer privaten Küche hergestellt. Da wir dieselben Arbeitsflächen, Geräte und Pralinenformen verwenden, können alle Sorten auch Spuren der Zutaten anderer Pralinen enthalten.",
+    "Kreuzkontakte mit Erdnüssen, Schalenfrüchten, Pinienkernen, Milch, glutenhaltigem Getreide, Soja, Ei und Sesam können nicht ausgeschlossen werden.",
+    "Die Allergenübersicht dient der Orientierung und ist möglicherweise nicht vollständig. Bei schweren Lebensmittelallergien raten wir vom Verzehr ab."
+  ],
+  "storage": "Bitte luftdicht, gekühlt und vor direkter Sonneneinstrahlung geschützt aufbewahren und zeitnah genießen.",
+  "footer": "© 2026 Diana & Moritz · Mit Liebe handgemacht.",
+  "allergenGroups": [
+    {
+      "id": "erdnuesse",
+      "label": "Erdnüsse"
+    },
+    {
+      "id": "schalenfruechte",
+      "label": "Schalenfrüchte"
+    },
+    {
+      "id": "pinienkerne",
+      "label": "Pinienkerne"
+    },
+    {
+      "id": "gluten",
+      "label": "Glutenhaltiges Getreide"
+    },
+    {
+      "id": "milch",
+      "label": "Milch"
+    },
+    {
+      "id": "soja",
+      "label": "Soja"
+    },
+    {
+      "id": "ei",
+      "label": "Ei"
+    },
+    {
+      "id": "sesam",
+      "label": "Sesam"
+    },
+    {
+      "id": "kokos",
+      "label": "Kokos"
+    },
+    {
+      "id": "zitrus",
+      "label": "Zitrusfrüchte"
+    },
+    {
+      "id": "beeren",
+      "label": "Himbeeren oder Erdbeeren"
+    }
+  ],
+  "chocolates": [
+    {
+      "id": "salted-snickers",
+      "name": "Salted Caramel Crunch",
+      "form": "Weihnachtsstern",
+      "chocolate": "Halbbitterschokolade (50 % Kakao)",
+      "description": "Ein kleiner Stern mit großem Geschmack: Feinherbe Schokolade trifft auf geröstete, gesalzene Erdnüsse und eine cremige Keks-Karamell-Füllung. Süß, salzig und wunderbar knusprig.",
+      "ingredients": [
+        "Ritter Sport Halbbitter 50 %",
+        "Keks-Karamell-Creme",
+        "Geröstete und gesalzene Erdnüsse"
+      ],
+      "allergens": [
+        {
+          "text": "Erdnüsse",
+          "groups": [
+            "erdnuesse"
+          ]
+        },
+        {
+          "text": "Gluten (Weizen)",
+          "groups": [
+            "gluten"
+          ]
+        },
+        {
+          "text": "Soja",
+          "groups": [
+            "soja"
+          ]
+        }
+      ],
+      "possibleTraces": [
+        {
+          "text": "Milch",
+          "groups": [
+            "milch"
+          ]
+        },
+        {
+          "text": "Schalenfrüchte",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Ei",
+          "groups": [
+            "ei"
+          ]
+        },
+        {
+          "text": "weiteres glutenhaltiges Getreide",
+          "groups": [
+            "gluten"
+          ]
+        }
+      ],
+      "otherIngredients": [],
+      "unconfirmed": [],
+      "illustration": {
+        "symbol": "stern",
+        "tone": "mandel",
+        "alt": "Dunkler Schokoladenstern"
+      }
+    },
+    {
+      "id": "zitrus-knusper",
+      "name": "Christmas Citrus Crunch",
+      "form": "Christbaumkugel",
+      "chocolate": "Halbbitterschokolade (50 % Kakao)",
+      "description": "Weihnachten zum Reinbeißen: Knusprige Schokoladenflocken und Cornflakes vereinen sich mit im Ofen gerösteter Clementinenzeste. Ein fruchtig-herber Genuss mit intensivem Zitrusaroma.",
+      "ingredients": [
+        "Ritter Sport Halbbitter 50 %",
+        "Zetti Knusperflocken Klassik (Vollmilch)",
+        "Cornflakes",
+        "Gerösteter Clementinenabrieb"
+      ],
+      "allergens": [
+        {
+          "text": "Gluten (Weizen, Roggen, Gerste, Hafer)",
+          "groups": [
+            "gluten"
+          ]
+        },
+        {
+          "text": "Soja",
+          "groups": [
+            "soja"
+          ]
+        },
+        {
+          "text": "Milch (einschließlich Laktose)",
+          "groups": [
+            "milch"
+          ]
+        },
+        {
+          "text": "Ei",
+          "groups": [
+            "ei"
+          ]
+        }
+      ],
+      "possibleTraces": [
+        {
+          "text": "Schalenfrüchte",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Erdnüsse",
+          "groups": [
+            "erdnuesse"
+          ]
+        },
+        {
+          "text": "Sesam",
+          "groups": [
+            "sesam"
+          ]
+        }
+      ],
+      "otherIngredients": [
+        {
+          "text": "Clementine (Zitrusfrucht)",
+          "groups": [
+            "zitrus"
+          ]
+        }
+      ],
+      "unconfirmed": [
+        {
+          "text": "Die Allergen- und Spurenangaben der verwendeten Cornflakes sind noch unvollständig.",
+          "groups": []
+        }
+      ],
+      "illustration": {
+        "symbol": "kugel",
+        "tone": "clementine",
+        "alt": "Dunkle Schokoladenkugel"
+      }
+    },
+    {
+      "id": "himbeer-iglu",
+      "name": "Raspberry Snow Iglu",
+      "form": "Facettenförmiges Iglu",
+      "chocolate": "Weiße Schokolade",
+      "description": "Zart wie der erste Schnee: Aromatische Pinienkerne, fruchtige Himbeeren und eine samtige weiße Schokoladencreme mit kleinen Erdbeerstückchen, abgerundet mit einem Hauch Agavendicksaft.",
+      "ingredients": [
+        "Weiße Schokolade",
+        "Gefriergetrocknete Himbeeren",
+        "Geröstete Pinienkerne",
+        "Weiße Schokoladencreme mit Erdbeerstückchen",
+        "Agavendicksaft"
+      ],
+      "allergens": [
+        {
+          "text": "Milch (einschließlich Laktose)",
+          "groups": [
+            "milch"
+          ]
+        }
+      ],
+      "possibleTraces": [
+        {
+          "text": "Schalenfrüchte",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Soja",
+          "groups": [
+            "soja"
+          ]
+        }
+      ],
+      "otherIngredients": [
+        {
+          "text": "Pinienkerne",
+          "groups": [
+            "pinienkerne"
+          ]
+        },
+        {
+          "text": "Himbeeren",
+          "groups": [
+            "beeren"
+          ]
+        },
+        {
+          "text": "Erdbeeren",
+          "groups": [
+            "beeren"
+          ]
+        },
+        {
+          "text": "Kokosöl",
+          "groups": [
+            "kokos"
+          ]
+        }
+      ],
+      "unconfirmed": [
+        {
+          "text": "Die Allergen- und Spurenangaben der weißen Schokolade sind noch unvollständig.",
+          "groups": []
+        }
+      ],
+      "illustration": {
+        "symbol": "iglu",
+        "tone": "himbeere",
+        "alt": "Facettiertes Iglu aus weißer Schokolade"
+      }
+    },
+    {
+      "id": "pistazien-herz",
+      "name": "Pistachio Christmas Heart",
+      "form": "Herz",
+      "chocolate": "Weiße Schokolade",
+      "description": "Ein Herz für Pistazienliebhaber: Cremige Pistazienfüllung trifft auf feine Mandeln und eine süße Hülle aus weißer Schokolade. Nussig, zartschmelzend und ein kleines bisschen luxuriös.",
+      "ingredients": [
+        "Weiße Schokolade",
+        "Pistaziencreme mit 30 % Pistazienmus",
+        "Mandeln"
+      ],
+      "allergens": [
+        {
+          "text": "Pistazien",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Mandeln",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Milch (einschließlich Laktose)",
+          "groups": [
+            "milch"
+          ]
+        }
+      ],
+      "possibleTraces": [
+        {
+          "text": "Erdnüsse",
+          "groups": [
+            "erdnuesse"
+          ]
+        },
+        {
+          "text": "glutenhaltiges Getreide",
+          "groups": [
+            "gluten"
+          ]
+        },
+        {
+          "text": "weitere Schalenfrüchte",
+          "groups": [
+            "schalenfruechte"
+          ]
+        }
+      ],
+      "otherIngredients": [],
+      "unconfirmed": [
+        {
+          "text": "Ob Manner-Waffeln verwendet wurden, ist noch offen. Falls ja, sind auch Weizen, Haselnüsse und Soja enthalten.",
+          "groups": [
+            "gluten",
+            "schalenfruechte",
+            "soja"
+          ]
+        },
+        {
+          "text": "Die Allergen- und Spurenangaben der weißen Schokolade sind noch unvollständig.",
+          "groups": []
+        }
+      ],
+      "illustration": {
+        "symbol": "herz",
+        "tone": "pistazie",
+        "alt": "Herz aus weißer Schokolade"
+      }
+    },
+    {
+      "id": "kokos-weihnachtsbaum",
+      "name": "Coconut Winter Tree",
+      "form": "Weihnachtsbaum",
+      "chocolate": "Dunkle Bitterschokolade",
+      "description": "Ein Hauch von Südsee mitten im Winter: Kräftige dunkle Schokolade umhüllt eine saftige, süße Füllung aus Kokosraspeln und gezuckerter Kondensmilch.",
+      "ingredients": [
+        "Dunkle Bitterschokolade",
+        "Kokosraspeln",
+        "Gezuckerte Kondensmilch"
+      ],
+      "allergens": [
+        {
+          "text": "Milch (einschließlich Laktose)",
+          "groups": [
+            "milch"
+          ]
+        }
+      ],
+      "possibleTraces": [],
+      "otherIngredients": [
+        {
+          "text": "Kokos",
+          "groups": [
+            "kokos"
+          ]
+        }
+      ],
+      "unconfirmed": [
+        {
+          "text": "Die Allergen- und Spurenangaben der dunklen Bitterschokolade sind noch unvollständig.",
+          "groups": []
+        }
+      ],
+      "illustration": {
+        "symbol": "baum",
+        "tone": "kokos",
+        "alt": "Weihnachtsbaum aus dunkler Schokolade"
+      }
+    },
+    {
+      "id": "mandel-taler",
+      "name": "Christmas Market Taler",
+      "form": "Handgegossener Schokoladentaler mit gebrannter Mandel",
+      "chocolate": "Mischung aus Halbbitterschokolade (50 % Kakao) und dunkler Bitterschokolade",
+      "description": "Ein kleiner Besuch auf dem Weihnachtsmarkt: Eine feinherbe Schokoladenmischung trifft auf eine knackige, gebrannte Mandel mit karamellisierter Zuckerkruste. Schlicht, handgemacht und herrlich weihnachtlich.",
+      "ingredients": [
+        "Ritter Sport Halbbitter 50 %",
+        "Dunkle Bitterschokolade",
+        "Gebrannte Mandeln"
+      ],
+      "allergens": [
+        {
+          "text": "Mandeln",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Soja",
+          "groups": [
+            "soja"
+          ]
+        }
+      ],
+      "possibleTraces": [
+        {
+          "text": "Erdnüsse",
+          "groups": [
+            "erdnuesse"
+          ]
+        },
+        {
+          "text": "weitere Schalenfrüchte",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Milch",
+          "groups": [
+            "milch"
+          ]
+        },
+        {
+          "text": "Ei",
+          "groups": [
+            "ei"
+          ]
+        },
+        {
+          "text": "glutenhaltiges Getreide",
+          "groups": [
+            "gluten"
+          ]
+        }
+      ],
+      "otherIngredients": [],
+      "unconfirmed": [
+        {
+          "text": "Die Spurenangaben zur dunklen Bitterschokolade und zu den gebrannten Mandeln sind noch unvollständig.",
+          "groups": []
+        }
+      ],
+      "illustration": {
+        "symbol": "taler",
+        "tone": "karamell",
+        "alt": "Dunkler Schokoladentaler mit gebrannter Mandel"
+      }
+    }
+  ]
+}
