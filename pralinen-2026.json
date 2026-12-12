@@ -134,7 +134,7 @@
       "ingredients": [
         "Ritter Sport Halbbitter 50 %",
         "Zetti Knusperflocken Klassik (Vollmilch)",
-        "Cornflakes",
+        "Cornflakes aus 100 % Mais",
         "Gerösteter Clementinenabrieb"
       ],
       "allergens": [
@@ -193,7 +193,7 @@
       ],
       "unconfirmed": [
         {
-          "text": "Die Allergen- und Spurenangaben der verwendeten Cornflakes sind noch unvollständig.",
+          "text": "Die Spurenangaben auf der Packung der Mais-Cornflakes sind noch offen.",
           "groups": []
         }
       ],
@@ -207,10 +207,10 @@
       "id": "himbeer-iglu",
       "name": "Raspberry Snow Iglu",
       "form": "Facettenförmiges Iglu",
-      "chocolate": "Weiße Schokolade",
+      "chocolate": "Weiße Schokolade von Lidl",
       "description": "Zart wie der erste Schnee: Aromatische Pinienkerne, fruchtige Himbeeren und eine samtige weiße Schokoladencreme mit kleinen Erdbeerstückchen, abgerundet mit einem Hauch Agavendicksaft.",
       "ingredients": [
-        "Weiße Schokolade",
+        "Weiße Schokolade von Lidl",
         "Gefriergetrocknete Himbeeren",
         "Geröstete Pinienkerne",
         "Weiße Schokoladencreme mit Erdbeerstückchen",
@@ -266,7 +266,7 @@
       ],
       "unconfirmed": [
         {
-          "text": "Die Allergen- und Spurenangaben der weißen Schokolade sind noch unvollständig.",
+          "text": "Die genaue Sorte und die Allergen- und Spurenangaben der weißen Lidl-Schokolade sind noch offen.",
           "groups": []
         }
       ],
@@ -280,12 +280,13 @@
       "id": "pistazien-herz",
       "name": "Pistachio Christmas Heart",
       "form": "Herz",
-      "chocolate": "Weiße Schokolade",
-      "description": "Ein Herz für Pistazienliebhaber: Cremige Pistazienfüllung trifft auf feine Mandeln und eine süße Hülle aus weißer Schokolade. Nussig, zartschmelzend und ein kleines bisschen luxuriös.",
+      "chocolate": "Weiße Schokolade von Lidl",
+      "description": "Ein Herz für Pistazienliebhaber: Cremige Pistazienfüllung trifft auf feine Mandeln, knusprige Manner-Waffeln und eine süße Hülle aus weißer Schokolade. Nussig, zartschmelzend und ein kleines bisschen luxuriös.",
       "ingredients": [
-        "Weiße Schokolade",
+        "Weiße Schokolade von Lidl",
         "Pistaziencreme mit 30 % Pistazienmus",
-        "Mandeln"
+        "Mandeln",
+        "Manner-Waffeln"
       ],
       "allergens": [
         {
@@ -304,6 +305,24 @@
           "text": "Milch (einschließlich Laktose)",
           "groups": [
             "milch"
+          ]
+        },
+        {
+          "text": "Haselnüsse",
+          "groups": [
+            "schalenfruechte"
+          ]
+        },
+        {
+          "text": "Gluten (Weizen)",
+          "groups": [
+            "gluten"
+          ]
+        },
+        {
+          "text": "Soja",
+          "groups": [
+            "soja"
           ]
         }
       ],
@@ -330,15 +349,7 @@
       "otherIngredients": [],
       "unconfirmed": [
         {
-          "text": "Ob Manner-Waffeln verwendet wurden, ist noch offen. Falls ja, sind auch Weizen, Haselnüsse und Soja enthalten.",
-          "groups": [
-            "gluten",
-            "schalenfruechte",
-            "soja"
-          ]
-        },
-        {
-          "text": "Die Allergen- und Spurenangaben der weißen Schokolade sind noch unvollständig.",
+          "text": "Die genaue Sorte und die Allergen- und Spurenangaben der weißen Lidl-Schokolade sind noch offen.",
           "groups": []
         }
       ],
@@ -352,10 +363,10 @@
       "id": "kokos-weihnachtsbaum",
       "name": "Coconut Winter Tree",
       "form": "Weihnachtsbaum",
-      "chocolate": "Dunkle Bitterschokolade",
+      "chocolate": "Ritter Sport Selection Bitterschokolade (ca. 80 % Kakao)",
       "description": "Ein Hauch von Südsee mitten im Winter: Kräftige dunkle Schokolade umhüllt eine saftige, süße Füllung aus Kokosraspeln und gezuckerter Kondensmilch.",
       "ingredients": [
-        "Dunkle Bitterschokolade",
+        "Ritter Sport Selection Bitterschokolade (ca. 80 % Kakao)",
         "Kokosraspeln",
         "Gezuckerte Kondensmilch"
       ],
@@ -378,7 +389,7 @@
       ],
       "unconfirmed": [
         {
-          "text": "Die Allergen- und Spurenangaben der dunklen Bitterschokolade sind noch unvollständig.",
+          "text": "Die genaue Sorte und die Spurenangaben der dunklen Ritter-Sport-Tafel sind noch zu bestätigen.",
           "groups": []
         }
       ],
@@ -392,11 +403,11 @@
       "id": "mandel-taler",
       "name": "Christmas Market Taler",
       "form": "Handgegossener Schokoladentaler mit gebrannter Mandel",
-      "chocolate": "Mischung aus Halbbitterschokolade (50 % Kakao) und dunkler Bitterschokolade",
+      "chocolate": "Ritter Sport Halbbitter (50 % Kakao) und Selection Bitterschokolade (ca. 80 % Kakao)",
       "description": "Ein kleiner Besuch auf dem Weihnachtsmarkt: Eine feinherbe Schokoladenmischung trifft auf eine knackige, gebrannte Mandel mit karamellisierter Zuckerkruste. Schlicht, handgemacht und herrlich weihnachtlich.",
       "ingredients": [
         "Ritter Sport Halbbitter 50 %",
-        "Dunkle Bitterschokolade",
+        "Ritter Sport Selection Bitterschokolade (ca. 80 % Kakao)",
         "Gebrannte Mandeln"
       ],
       "allergens": [
@@ -448,7 +459,7 @@
       "otherIngredients": [],
       "unconfirmed": [
         {
-          "text": "Die Spurenangaben zur dunklen Bitterschokolade und zu den gebrannten Mandeln sind noch unvollständig.",
+          "text": "Die genaue Sorte der dunklen Ritter-Sport-Tafel sowie deren Spurenangaben und die der gebrannten Mandeln sind noch zu bestätigen.",
           "groups": []
         }
       ],
